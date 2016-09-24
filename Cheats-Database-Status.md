@@ -3,7 +3,7 @@
 | Title ID  |Game Name  | Region  | Realtime  | Savedata  |
 | -------------  | ------------- | ------------- | ------------- | ------------- |
 | PCSB00246  | **Hungry Giraffe**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
-| PCSB00246  | **Duke Nukem 3D**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
+| PCSB00437  | **Duke Nukem 3D**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSB00550  | **Tales of Hearts R**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00861  | **Digimon Cyber Sleuth**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00244  | **Valhalla Knights 3**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
