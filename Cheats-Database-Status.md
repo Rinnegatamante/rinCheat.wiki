@@ -4,6 +4,7 @@
 | -------------  | ------------- | ------------- | ------------- | ------------- |
 | PCSB00048  | **Ridge Racer**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00182  | **MUD: FIM Motorcross World Championship**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSB00244  | **Jetpack Joyride**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00246  | **Hungry Giraffe**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSB00437  | **Duke Nukem 3D**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSB00550  | **Tales of Hearts R**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
