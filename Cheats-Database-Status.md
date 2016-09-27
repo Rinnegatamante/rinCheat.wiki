@@ -10,6 +10,7 @@
 | PCSB00550  | **Tales of Hearts R**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00861  | **Digimon Cyber Sleuth**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00898  | **Attack on Titan: Wings of Liberty**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00015  | **Shinobido 2: Revenge of Zen**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00244  | **Valhalla Knights 3**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00360  | **Disgaea 4: A Promise Revisited**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00429  | **Tales of Hearts R**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
