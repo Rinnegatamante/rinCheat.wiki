@@ -1,0 +1,7 @@
+# Compatibility List
+
+| Title ID  |Game Name  | Region  | Net Access  | Stream Support  | HW Accelerated Stream |
+| -------------  | ------------- | ------------- | ------------- | ------------- | ------------- |
+| PCSB00116  | **Pinball Arcade**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
+| PCSB00652  | **Rock Boshers DX: DC**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
+| PCSB00830  | **Sword Art Online: Lost Song**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
