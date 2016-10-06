@@ -20,6 +20,6 @@
 | PCSE00429  | **Tales of Hearts R**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00582  | **Adventure Time: The Secret of the Nameless Kingdom**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00786  | **Legend of Heroes: Trails of Cold Steel**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
-| PCSF00006  | **Everybody's Golf**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
-| PCSF00427  | **Dead Nation**  | GLOBAL  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSF00006  | **Everybody's Golf**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSF00427  | **Dead Nation**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSG00316  | **Eiyuu Senki**  | JPN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
