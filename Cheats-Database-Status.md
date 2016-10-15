@@ -4,7 +4,7 @@
 | -------------  | ------------- | ------------- | ------------- | ------------- |
 | PCSB00048  | **Ridge Racer**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00182  | **MUD: FIM Motorcross World Championship**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
-| PCSB00231  | **MUD: FIM Motorcross World Championship**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSB00231  | **Alien Breed**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00244  | **Jetpack Joyride**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00246  | **Hungry Giraffe**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSB00249  | **Ninja Gaiden 2**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
