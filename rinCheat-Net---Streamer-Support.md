@@ -3,6 +3,8 @@
 | Title ID  |Game Name  | Region  | Net Access  | Stream Support  | HW Accelerated Stream |
 | -------------  | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PCSA00103  | **Resogun**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
+| PCSA00158  | **The Unfinished Swan**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
+| PCSB00116  | **Super Monkey Ball: Banana Splitz**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00116  | **Pinball Arcade**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSB00161  | **Sine Mora**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00189  | **Guacamele**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
@@ -13,6 +15,7 @@
 | PCSB00662  | **Woah Dave!**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00693  | **Steamworld Heist**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00724  | **Steins;Gate**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
+| PCSB00767  | **Croixleur Sigma**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSB00830  | **Sword Art Online: Lost Song**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00861  | **Digimon Story Cyber Sleuth**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00006  | **Army Corps of Hell**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
@@ -26,4 +29,4 @@
 | PCSE00686  | **Nova-111**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00710  | **Earth Defence Force**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSF00010  | **Hustle Kings**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
-
+| PCSF00023  | **Escape Plan**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
