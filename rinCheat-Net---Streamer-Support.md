@@ -31,4 +31,5 @@
 | PCSE00912  | **Dragon Quest Builders**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSF00010  | **Hustle Kings**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSF00023  | **Escape Plan**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
+| PCSG00291  | **Amagami**  | JPN  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSG00551  | **Taiko no Tatsujin: V Version**  | JPN  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
