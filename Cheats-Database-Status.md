@@ -37,5 +37,6 @@
 | PCSG00316  | **Eiyuu Senki**  | JPN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSG00760  | **Gundam Breaker 3**  | JPN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSH00148  | **Genkai Tokki: Moero Chronicle**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
-| PCSH00195  | **Mobile Suit Gundam Extreme Vs Force**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSH00187  | **Resident Evil: Revelations 2**  | ASN  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSH00195  | **Digimon: Next Order**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSH00196  | **Mobile Suit Gundam Extreme Vs Force**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
