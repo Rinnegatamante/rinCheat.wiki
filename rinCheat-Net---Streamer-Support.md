@@ -25,6 +25,7 @@
 | PCSE00007  | **Asphalt: Injection**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00019  | **Dragon's Crown**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00036  | **Hatsune Miku: Project Diva f**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
+| PCSE00084  | **Madden NFL 13**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00119  | **Ragnarok Odyssey**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00249  | **Hotline Miami**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00269  | **Batman: Arkham Origins Blackgate**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
