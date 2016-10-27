@@ -2,6 +2,7 @@
 
 | Title ID  |Game Name  | Region  | Realtime  | Savedata  |
 | -------------  | ------------- | ------------- | ------------- | ------------- |
+| PCSB00041  | **Dungeon Hunter: Alliance**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00048  | **Ridge Racer**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00182  | **MUD: FIM Motorcross World Championship**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00231  | **Alien Breed**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
@@ -19,12 +20,16 @@
 | PCSE00006  | **Army Corps of Hell**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00007  | **Asphalt: Injection**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00015  | **Shinobido 2: Revenge of Zen**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00019  | **Dragon's Crown**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00119  | **Ragnarok Odyssey**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00244  | **Valhalla Knights 3**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00291  | **Crazy Market**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00317  | **Terraria**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00360  | **Disgaea 4: A Promise Revisited**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00388  | **Titan Attacks**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00414  | **Ultratron**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00429  | **Tales of Hearts R**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00458  | **Phantom Breaker: Battlegrounds**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00493  | **Switch Galaxy Ultra**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSE00500  | **Senran Kagura: Shinovi Versus**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSE00567  | **La-Mulana Ex**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
@@ -38,5 +43,5 @@
 | PCSG00760  | **Gundam Breaker 3**  | JPN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSH00148  | **Genkai Tokki: Moero Chronicle**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSH00187  | **Resident Evil: Revelations 2**  | ASN  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
-| PCSH00195  | **Digimon: Next Order**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
-| PCSH00196  | **Mobile Suit Gundam Extreme Vs Force**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSH00195  | **Mobile Suit Gundam Extreme Vs Force**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSH00261  | **Digimon: Next Order**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
