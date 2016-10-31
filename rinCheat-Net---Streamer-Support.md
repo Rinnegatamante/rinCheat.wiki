@@ -1,7 +1,10 @@
 # Compatibility List
 
-| Title ID  |Game Name  | Region  | Net Access  | Stream Support  | HW Accelerated Stream |
+| Title ID  |Game Name  | Region  | FTP Access  | Stream Support  | HW Accelerated Stream |
 | -------------  | ------------- | ------------- | ------------- | ------------- | ------------- |
+| PCSA00079  | **Smart As**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
+| PCSA00096  | **Sly Cooper & The Thevius Raccoonus**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
+| PCSA00158  | **The Unfinished Swan**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSA00103  | **Resogun**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSA00158  | **The Unfinished Swan**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00041  | **Dungeon Hunter: Alliance**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
@@ -21,14 +24,17 @@
 | PCSB00767  | **Croixleur Sigma**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSB00830  | **Sword Art Online: Lost Song**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00861  | **Digimon Story Cyber Sleuth**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
-| PCSE00006  | **Army Corps of Hell**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
+| PCSE00004  | **Army Corps of Hell**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
+| PCSE00006  | **Ultimate Marvel Vs Capcom 3**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00007  | **Asphalt: Injection**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
+| PCSE00010  | ** Michael Jackson The Experience**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00019  | **Dragon's Crown**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00036  | **Hatsune Miku: Project Diva f**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00084  | **Madden NFL 13**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00119  | **Ragnarok Odyssey**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00249  | **Hotline Miami**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00269  | **Batman: Arkham Origins Blackgate**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
+| PCSE00359  | **Mind=0**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00369  | **Munch's Oddysse HD**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00383  | **Borderlands 2**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00401  | **Deception IV: Blood Ties**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
@@ -41,6 +47,7 @@
 | PCSE00710  | **Earth Defence Force**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00781  | **Zero Escape: Zero Time**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00806  | **Crypt of the Necrodancer**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
+| PCSE00881  | **GalGun: Double Peace**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00912  | **Dragon Quest Builders**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSF00010  | **Hustle Kings**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSF00023  | **Escape Plan**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
