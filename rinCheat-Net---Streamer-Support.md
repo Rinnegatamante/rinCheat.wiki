@@ -48,6 +48,7 @@
 | PCSE00781  | **Zero Escape: Zero Time**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
 | PCSE00806  | **Crypt of the Necrodancer**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00881  | **GalGun: Double Peace**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
+| PCSE00896  | **The Legend of Heroes: Trails of Cold Steel II**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSE00912  | **Dragon Quest Builders**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSF00010  | **Hustle Kings**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSF00023  | **Escape Plan**  | AUS  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/yes.png)
