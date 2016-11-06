@@ -2,9 +2,11 @@
 
 | Title ID  |Game Name  | Region  | Realtime  | Savedata  |
 | -------------  | ------------- | ------------- | ------------- | ------------- |
+| PCSA00096  | **Sly Cooper & the Thevius Raccoonus**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00041  | **Dungeon Hunter: Alliance**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00048  | **Ridge Racer**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00182  | **MUD: FIM Motorcross World Championship**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSB00230  | **Let’s Fish ! Hooked On**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00231  | **Alien Breed**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00244  | **Jetpack Joyride**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00246  | **Hungry Giraffe**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
@@ -25,6 +27,7 @@
 | PCSE00244  | **Valhalla Knights 3**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00291  | **Crazy Market**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00317  | **Terraria**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00359  | **Mind 0**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00360  | **Disgaea 4: A Promise Revisited**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00388  | **Titan Attacks**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00414  | **Ultratron**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
@@ -34,6 +37,7 @@
 | PCSE00500  | **Senran Kagura: Shinovi Versus**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSE00567  | **La-Mulana Ex**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00582  | **Adventure Time: The Secret of the Nameless Kingdom**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00661  | **Hyperdimension Neptunia Re;birth3 V Generation**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00666  | **Heroes of Loot**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00786  | **Legend of Heroes: Trails of Cold Steel**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSF00006  | **Everybody's Golf**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
