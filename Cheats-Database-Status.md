@@ -34,7 +34,7 @@
 | PCSE00429  | **Tales of Hearts R**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00458  | **Phantom Breaker: Battlegrounds**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00493  | **Switch Galaxy Ultra**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
-| PCSE00500  | **Senran Kagura: Shinovi Versus**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
+| PCSE00500  | **Senran Kagura: Shinovi Versus**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00567  | **La-Mulana Ex**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00582  | **Adventure Time: The Secret of the Nameless Kingdom**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00661  | **Hyperdimension Neptunia Re;birth3 V Generation**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
