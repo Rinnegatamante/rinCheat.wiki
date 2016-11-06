@@ -2,7 +2,7 @@
 
 | Title ID  |Game Name  | Region  | Realtime  | Savedata  |
 | -------------  | ------------- | ------------- | ------------- | ------------- |
-| PCSA00096  | **Sly Cooper & the Thevius Raccoonus**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSA00096  | **Sly Cooper & the Thevius Raccoonus**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00041  | **Dungeon Hunter: Alliance**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00048  | **Ridge Racer**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSB00182  | **MUD: FIM Motorcross World Championship**  | EUR  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
