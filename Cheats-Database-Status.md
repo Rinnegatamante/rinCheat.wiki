@@ -42,6 +42,7 @@
 | PCSE00661  | **Hyperdimension Neptunia Re;birth3 V Generation**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00666  | **Heroes of Loot**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00786  | **Legend of Heroes: Trails of Cold Steel**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00912  | **Dragon Quest Builders**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/no.png)
 | PCSF00006  | **Everybody's Golf**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSF00010  | **Hustle Kings**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSF00427  | **Dead Nation**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
