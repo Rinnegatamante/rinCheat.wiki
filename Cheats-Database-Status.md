@@ -26,6 +26,7 @@
 | PCSE00019  | **Dragon's Crown**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00119  | **Ragnarok Odyssey**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00244  | **Valhalla Knights 3**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSE00273  | **Rainbow Moon**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00291  | **Crazy Market**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00317  | **Terraria**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSE00359  | **Mind 0**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
