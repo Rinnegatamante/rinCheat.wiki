@@ -49,6 +49,7 @@
 | PCSF00006  | **Everybody's Golf**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSF00010  | **Hustle Kings**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSF00427  | **Dead Nation**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
+| PCSF00441  | **Looney Tunes Galactic Sports**  | AUS  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSG00316  | **Eiyuu Senki**  | JPN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSG00760  | **Gundam Breaker 3**  | JPN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
 | PCSH00148  | **Genkai Tokki: Moero Chronicle**  | ASN  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/yes.png)
