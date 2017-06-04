@@ -4,7 +4,6 @@
 | -------------  | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PCSA00079  | **Smart As**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSA00096  | **Sly Cooper & The Thevius Raccoonus**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
-| PCSA00158  | **The Unfinished Swan**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSA00103  | **Resogun**  | USA  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
 | PCSA00158  | **The Unfinished Swan**  | USA  | ![](http://rinnegatamante.it/no.png)  | ![](http://rinnegatamante.it/no.png) | ![](http://rinnegatamante.it/no.png)
 | PCSB00041  | **Dungeon Hunter: Alliance**  | EUR  | ![](http://rinnegatamante.it/yes.png)  | ![](http://rinnegatamante.it/yes.png) | ![](http://rinnegatamante.it/no.png)
